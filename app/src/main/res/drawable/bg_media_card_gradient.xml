@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  影音播放页 · 控制卡片渐变背景
+  半透明青柚绿渐变 + 12dp 圆角
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:centerColor="#1448BB78"
+        android:endColor="#0A48BB78"
+        android:startColor="#2048BB78"
+        android:type="linear" />
+    <corners android:radius="16dp" />
+</shape>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 基础主题 -->
+    <style name="Theme.CKWApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- ── 主色调 ── -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_surface</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        <!-- ── 辅助色调 ── -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/text_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_surface</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_dark</item>
+
+        <!-- ── 背景 / 表面色 ── -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- ── 错误色 ── -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/error_surface</item>
+
+        <!-- ── 文字默认色 ── -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorTertiary">@color/text_tertiary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- ── 沉浸式状态栏（边缘到边缘显示） ── -->
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarDividerColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+
+        <!-- 状态栏图标：false=白色图标（主色深绿底），true=深色图标 -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- 三键导航栏图标色：亮色背景下用深色图标 -->
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- ── 页面过渡动画（淡入淡出 + 滑动） ── -->
+        <item name="android:windowAnimationStyle">@style/Animation.CKWApp.Activity</item>
+
+        <!-- ── 全局水波纹颜色 ── -->
+        <item name="colorControlHighlight">@color/primary_light</item>
+
+    </style>
+
+    <!-- 主题叠加层 -->
+    <style name="Theme.CKWApp.Overlay" parent="Theme.CKWApp">
+        <item name="materialButtonStyle">@style/Widget.CKWApp.Button.Primary</item>
+        <item name="materialCardViewStyle">@style/Widget.CKWApp.CardView</item>
+        <item name="textInputStyle">@style/Widget.CKWApp.TextInputLayout</item>
+        <item name="bottomNavigationStyle">@style/Widget.CKWApp.BottomNavigationView</item>
+        <item name="floatingActionButtonStyle">@style/Widget.CKWApp.FloatingActionButton</item>
+    </style>
+
+</resources>

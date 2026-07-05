@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_intro"
+        android:title="功能介绍"
+        android:icon="@drawable/ic_checkin"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_checkin_detail"
+        android:title="打卡详情"
+        android:icon="@drawable/ic_camera_add"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="关于我们"
+        android:icon="@drawable/ic_add"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="@string/menu_logout"
+        android:icon="@drawable/ic_login_password"
+        app:showAsAction="never" />
+
+</menu>

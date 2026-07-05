@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 校园资讯 Banner 1 - 图书馆·知识殿堂 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 深蓝紫渐变背景 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#4A90D9"
+                android:endColor="#2E5FA1"
+                android:angle="315" />
+        </shape>
+    </item>
+    <!-- 顶部光晕 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#66FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="270"
+                android:centerY="0.3" />
+        </shape>
+    </item>
+    <!-- 底部装饰圆弧 -->
+    <item android:bottom="-40dp">
+        <shape>
+            <solid android:color="#1A000000" />
+            <corners android:radius="80dp" />
+        </shape>
+    </item>
+</layer-list>

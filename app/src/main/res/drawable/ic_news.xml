@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <!-- 资讯/文章图标 -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,11H4V8h16V11zM20,15H13v-2h7V15zM20,19H13v-2h7V19zM4,19h7v-6H4V19zM21,4H3C1.9,4 1,4.9 1,6v12c0,1.1 0.9,2 2,2h18c1.1,0 2,-0.9 2,-2V6C23,4.9 22.1,4 21,4zM21,18H3V6h18V18z" />
+</vector>

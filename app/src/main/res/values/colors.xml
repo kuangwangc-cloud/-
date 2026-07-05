@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色系 · 青柚绿 -->
+    <color name="primary">#48BB78</color>              <!-- 主色：按钮、选中态、强调元素 -->
+    <color name="primary_dark">#2F855A</color>          <!-- 主色深色：状态栏、按压态 -->
+    <color name="primary_light">#C6F6D5</color>         <!-- 主色浅色：波纹、选中背景 -->
+    <color name="primary_variant">#38A169</color>       <!-- 主色变体：渐变过渡 -->
+    <color name="primary_surface">#E6FFED</color>       <!-- 主色表面：卡片底色、高亮区块 -->
+
+    <!-- 辅助色系 · 暖橙 -->
+    <color name="secondary">#FF9A3C</color>             <!-- 辅助色：FAB、重要按钮、标签 -->
+    <color name="secondary_dark">#DD6B20</color>         <!-- 辅助深色：按压态 -->
+    <color name="secondary_light">#FFE8CC</color>        <!-- 辅助浅色：波纹 -->
+    <color name="secondary_surface">#FFF3E6</color>      <!-- 辅助表面：高亮背景 -->
+
+    <!-- 文字色阶 -->
+    <color name="text_primary">#1A1A1A</color>           <!-- 一级文字：标题、重要内容 -->
+    <color name="text_secondary">#666666</color>          <!-- 二级文字：副标题、正文 -->
+    <color name="text_tertiary">#999999</color>           <!-- 三级文字：提示、时间戳 -->
+    <color name="text_hint">#BBBBBB</color>               <!-- 四级文字：placeholder、禁用态 -->
+    <color name="text_on_primary">#FFFFFF</color>         <!-- 主色上的文字（白色） -->
+    <color name="text_on_secondary">#FFFFFF</color>       <!-- 辅助色上的文字（白色） -->
+
+    <!-- 背景色 -->
+    <color name="background">#F0F4F0</color>              <!-- 页面背景：淡绿灰，呼应青柚主题 -->
+    <color name="background_light">#F8FAF8</color>         <!-- 浅页面背景：近白色微绿（旧版兼容） -->
+    <color name="surface">#FFFFFF</color>                 <!-- 卡片/弹窗表面色 -->
+    <color name="surface_variant">#F7F8FA</color>         <!-- 次要表面：列表分组、区块底色 -->
+    <color name="card_background">#FFFFFF</color>         <!-- 卡片背景 -->
+    <color name="scrim">#4D000000</color>                 <!-- 遮罩层（30%黑） -->
+
+    <!-- 分割线 / 描边 -->
+    <color name="divider">#E8E8E8</color>                 <!-- 列表分割线 -->
+    <color name="divider_light">#F2F2F2</color>           <!-- 浅分割线 -->
+    <color name="outline">#E0E0E0</color>                 <!-- 输入框边框 / 卡片描边 -->
+    <color name="outline_variant">#D0D0D0</color>         <!-- 较深描边（聚焦态） -->
+
+    <!-- 功能色 -->
+    <color name="error">#E53E3E</color>                   <!-- 错误/删除 -->
+    <color name="error_surface">#FFF5F5</color>           <!-- 错误背景 -->
+    <color name="success">#48BB78</color>                 <!-- 成功（同主色） -->
+    <color name="warning">#FF9A3C</color>                 <!-- 警告（同辅助色） -->
+    <color name="info">#3182CE</color>                    <!-- 信息提示 -->
+
+    <!-- 系统栏 -->
+    <color name="status_bar">#2F855A</color>              <!-- 状态栏（日间模式） -->
+    <color name="nav_bar">#FFFFFF</color>                 <!-- 导航栏背景 -->
+    <color name="nav_bar_dark">#1A1A1A</color>           <!-- 导航栏背景（暗色模式） -->
+
+    <!-- 基础色 -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

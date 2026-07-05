@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 校园资讯 Banner 3 - 科技创新·实验室 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 深紫到青蓝渐变 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#8E2DE2"
+                android:endColor="#4A00E0"
+                android:angle="270" />
+        </shape>
+    </item>
+    <!-- 科技光效覆盖 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#40FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="0" />
+        </shape>
+    </item>
+</layer-list>

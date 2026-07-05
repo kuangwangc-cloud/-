@@ -1,0 +1,118 @@
+[versions]
+# ===== 构建工具 =====
+agp = "8.9.1"
+kotlin = "2.0.21"
+
+# ===== AndroidX 核心（compileSdk 33 兼容） =====
+coreKtx = "1.12.0"
+lifecycleRuntimeKtx = "2.6.2"
+activityCompose = "1.7.2"
+
+# ===== Compose（BOM 统一版本管理） =====
+composeBom = "2023.10.01"
+
+# ===== 网络 =====
+retrofit = "2.9.0"
+okhttp = "4.12.0"
+
+# ===== 多媒体 / 图片 =====
+glide = "4.16.0"
+circleImageView = "3.1.0"
+androidxMedia = "1.7.0"
+
+# ===== 图表 =====
+mpAndroidChart = "3.1.0"
+
+# ===== 数据库（Room）=====
+room = "2.5.2"
+
+# ===== 动态权限 =====
+permissionsDispatcher = "4.9.2"
+
+# ===== 美化 / Material Design =====
+material = "1.9.0"
+swiperefreshlayout = "1.1.0"
+viewpager2 = "1.0.0"
+
+# ===== 测试 =====
+junit = "4.13.2"
+junitVersion = "1.2.0"
+espressoCore = "3.6.1"
+
+
+[libraries]
+# ═══════════════════════════════════════════════
+# AndroidX 核心库
+# ═══════════════════════════════════════════════
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+
+# ═══════════════════════════════════════════════
+# Compose（版本由 BOM 统一管理）
+# ═══════════════════════════════════════════════
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+# ═══════════════════════════════════════════════
+# 网络 - Retrofit2 + OkHttp（均来自 Maven Central）
+# ═══════════════════════════════════════════════
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+okhttp-logging-interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+
+# ═══════════════════════════════════════════════
+# 多媒体 - Glide 图片加载（Maven Central）
+# ═══════════════════════════════════════════════
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+glide-compiler = { group = "com.github.bumptech.glide", name = "compiler", version.ref = "glide" }
+
+# ═══════════════════════════════════════════════
+# 美化/UI 组件
+# ═══════════════════════════════════════════════
+circleimageview = { group = "de.hdodenhof", name = "circleimageview", version.ref = "circleImageView" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-swiperefreshlayout = { group = "androidx.swiperefreshlayout", name = "swiperefreshlayout", version.ref = "swiperefreshlayout" }
+androidx-viewpager2 = { group = "androidx.viewpager2", name = "viewpager2", version.ref = "viewpager2" }
+
+# ═══════════════════════════════════════════════
+# 图表 - MPAndroidChart（JitPack 稳定发行版 v3.1.0）
+# ═══════════════════════════════════════════════
+mpandroidchart = { group = "com.github.PhilJay", name = "MPAndroidChart", version.ref = "mpAndroidChart" }
+
+# ═══════════════════════════════════════════════
+# 数据库 - Room（Maven Central，KAPT 注解处理）
+# ═══════════════════════════════════════════════
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+
+# ═══════════════════════════════════════════════
+# 动态权限 - PermissionsDispatcher（Maven Central）
+# ═══════════════════════════════════════════════
+permissionsdispatcher = { group = "org.permissionsdispatcher", name = "permissionsdispatcher", version.ref = "permissionsDispatcher" }
+permissionsdispatcher-processor = { group = "org.permissionsdispatcher", name = "permissionsdispatcher-processor", version.ref = "permissionsDispatcher" }
+
+# ═══════════════════════════════════════════════
+# 多媒体 - AndroidX Media
+# ═══════════════════════════════════════════════
+androidx-media = { group = "androidx.media", name = "media", version.ref = "androidxMedia" }
+
+# ═══════════════════════════════════════════════
+# 测试
+# ═══════════════════════════════════════════════
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

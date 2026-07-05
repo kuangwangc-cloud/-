@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_checkin"
+        android:icon="@drawable/ic_checkin"
+        android:title="@string/tab_checkin" />
+
+    <item
+        android:id="@+id/nav_news"
+        android:icon="@drawable/ic_news"
+        android:title="@string/tab_news" />
+
+    <item
+        android:id="@+id/nav_media"
+        android:icon="@drawable/ic_media"
+        android:title="@string/tab_media" />
+
+    <item
+        android:id="@+id/nav_mine"
+        android:icon="@drawable/ic_mine"
+        android:title="@string/tab_mine" />
+
+</menu>

@@ -1,0 +1,650 @@
+--------- beginning of system
+06-23 01:46:45.457   736   979 W ActivityTaskManager: callingPackage for (uid=2000, pid=9303) has no WPC
+--------- beginning of main
+06-23 01:46:45.481   736   979 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@bd202cd does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-23 01:46:45.486   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+06-23 01:46:45.486   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+06-23 01:46:45.487   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+06-23 01:46:45.488   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+06-23 01:46:45.515   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+06-23 01:46:45.519   553  1207 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:46:45.521   736   979 D CompatChangeReporter: Compat change id reported: 205907456; UID 10226; state: ENABLED
+06-23 01:46:45.530   736   979 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+06-23 01:46:45.537  1003  1062 V WindowManagerShell: Transition requested (#100): android.os.BinderProxy@4705a60 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=299 effectiveUid=10226 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity } baseActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} topActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} origActivity=null realActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} numActivities=1 lastActiveTime=4498782 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@59feb19} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{d0ee7de com.example.ckwapp.CkwSplashActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 100 }
+06-23 01:46:45.549   736   762 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@bd202cd does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-23 01:46:45.549  1003  1062 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+06-23 01:46:45.554  1003  1127 I ndroid.systemui: AssetManager2(0x7c3846a81f78) locale list changing from [] to [en-US]
+06-23 01:46:45.557   553   553 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:46:45.581  1130  1130 W SplitSelectStateCtor: Missing session instanceIds
+06-23 01:46:45.581  1130  1130 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+06-23 01:46:45.582  1003  1062 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=527
+06-23 01:46:45.598   736  2361 I AppsFilter: interaction: PackageSetting{4885f0e com.example.myapplicationmd5/10220} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.598   736  2361 I AppsFilter: interaction: PackageSetting{bd57f3c com.example.myapplicationdm4/10221} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.598   736  2361 I AppsFilter: interaction: PackageSetting{b13a4c5 com.example.myapplicationdm3/10218} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{8ef5e1a com.example.myapplication/10217} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{eb32d4b com.android.microdroid.empty_payload/10202} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{d195328 com.example.dmdm/10225} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{40ec841 com.example.dm8/10224} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{e9541e6 com.example.a5_26/10223} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{d855327 com.example.a5_19/10222} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.599   736  2361 I AppsFilter: interaction: PackageSetting{84479d4 com.example.activitytest/10219} -> PackageSetting{f24a2db com.example.qingyoucampus/10226} BLOCKED
+06-23 01:46:45.675   649   726 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:45.676   649   726 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:45.695   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:45.706   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:45.712   736  2361 D CoreBackPreview: Window{fc091b7 u0 Splash Screen com.example.qingyoucampus}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b889242, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-23 01:46:45.715   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:45.715   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:45.716   480   480 D Zygote  : Forked child process 9306
+06-23 01:46:45.770   736   770 W ActivityManager: Slow operation: 213ms so far, now at startProcess: returned from zygote!
+06-23 01:46:45.771   736   770 W ActivityManager: Slow operation: 222ms so far, now at startProcess: done updating battery stats
+06-23 01:46:45.772   736   770 W ActivityManager: Slow operation: 223ms so far, now at startProcess: building log message
+06-23 01:46:45.774   736   770 I ActivityManager: Start proc 9306:com.example.qingyoucampus/u0a226 for next-top-activity {com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity}
+06-23 01:46:45.774   736   770 W ActivityManager: Slow operation: 225ms so far, now at startProcess: starting to update pids map
+06-23 01:46:45.774   736   770 I ActivityManager: ProcessObserver broadcast disabled
+06-23 01:46:45.774   736   770 W ActivityManager: Slow operation: 225ms so far, now at startProcess: done updating pids map
+06-23 01:46:45.852   736   759 V WindowManager: Sent Transition (#100) createdAt=06-23 01:46:45.490 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=299 effectiveUid=10226 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity } baseActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} topActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} origActivity=null realActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} numActivities=1 lastActiveTime=4498782 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ec93fc1 Task{8bd29bf #299 type=standard A=10226:com.example.qingyoucampus}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{d632366 com.example.ckwapp.CkwSplashActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 100 }
+06-23 01:46:45.854  1003  7693 V WindowManagerShell: onTransitionReady(transaction=3161095933953)
+06-23 01:46:45.856   736   759 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+06-23 01:46:45.858   736   759 V WindowManager:     info={id=100 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:46:45.858   736   759 V WindowManager:         {WCT{RemoteToken{ec93fc1 Task{8bd29bf #299 type=standard A=10226:com.example.qingyoucampus}}} m=OPEN f=NONE leash=Surface(name=Task=299)/@0xd6da445 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:46:45.858   736   759 V WindowManager:         {WCT{RemoteToken{a2a436 Task{b9ac5d1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xd203fe3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:46:45.858   736   759 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0x9e13c12 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+06-23 01:46:45.858   736   759 V WindowManager:     ]}
+06-23 01:46:45.863  1003  1062 V WindowManagerShell: onTransitionReady (#100) android.os.BinderProxy@4705a60: {id=100 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:46:45.863  1003  1062 V WindowManagerShell:         {m=OPEN f=NONE leash=Surface(name=Task=299)/@0xc689ccb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:46:45.863  1003  1062 V WindowManagerShell:         {m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x852cca8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:46:45.863  1003  1062 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0x78c83c1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+06-23 01:46:45.863  1003  1062 V WindowManagerShell:     ]}
+06-23 01:46:45.866  1003  1062 V WindowManagerShell: Playing animation for (#100) android.os.BinderProxy@4705a60@0
+06-23 01:46:45.866  1003  1062 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+06-23 01:46:45.867  1003  1062 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=100 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=299)/@0xc689ccb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x852cca8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0x78c83c1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+06-23 01:46:45.868  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@481324d windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ce41102, appThread = android.app.IApplicationThread$Stub$Proxy@3d60a13, debugName = overlayBackTransition }}
+06-23 01:46:45.868  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6e64450, appThread = android.app.IApplicationThread$Stub$Proxy@ebba649, debugName = LauncherToDream }}
+06-23 01:46:45.868  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8063b4e, appThread = android.app.IApplicationThread$Stub$Proxy@d0d346f, debugName = QuickstepLaunchHome }}
+06-23 01:46:45.868  1003  1062 V WindowManagerShell:  Delegate animation for (#100) to null
+06-23 01:46:45.868  1003  1062 V WindowManagerShell: start default transition animation, info = {id=100 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=299)/@0xc689ccb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x852cca8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0x78c83c1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}]}
+06-23 01:46:45.882  1003  1062 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@76dda43 animAttr=0x13 type=OPEN isEntrance=false
+06-23 01:46:45.886  9306  9306 I e.qingyoucampus: Late-enabling -Xcheck:jni
+06-23 01:46:45.892  1003  1062 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@b89d79f animAttr=0x12 type=OPEN isEntrance=true
+06-23 01:46:45.895  1003  1062 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@270998f
+06-23 01:46:46.124   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:46.130   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:46.131   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:46.220  1003  1062 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#100) android.os.BinderProxy@4705a60@0
+06-23 01:46:46.224   736   759 V WindowManager: Finish Transition (#100): created at 06-23 01:46:45.490 collect-started=0.323ms request-sent=37.541ms started=60.383ms ready=353.662ms sent=357.211ms commit=55.108ms finished=731.512ms
+06-23 01:46:46.227  1130  1130 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+06-23 01:46:46.229  1003  1062 V WindowManagerShell: Track 0 became idle
+06-23 01:46:46.230  1003  1062 V WindowManagerShell: All active transition animations finished
+06-23 01:46:46.238  1130  1130 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+06-23 01:46:46.468   736   840 D ActivityManager: freezing 1759 com.google.android.gms
+06-23 01:46:46.566  9306  9306 I e.qingyoucampus: Using CollectorTypeCMC GC.
+06-23 01:46:46.583  9306  9306 W e.qingyoucampus: Unexpected CPU variant for x86: x86_64.
+06-23 01:46:46.583  9306  9306 W e.qingyoucampus: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+06-23 01:46:46.654   561   584 I adbd    : jdwp connection from 9306
+06-23 01:46:46.734  9306  9306 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 01:46:46.824   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:47.134   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:47.134   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:47.136   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:47.204   561   561 W adbd    : type=1400 audit(0.0:645): avc:  denied  { getattr } for  path="/sys/fs/cgroup/apps/uid_10226/pid_9306/cgroup.freeze" dev="cgroup2" ino=9599 scontext=u:r:adbd:s0 tcontext=u:object_r:cgroup_v2:s0 tclass=file permissive=0
+06-23 01:46:48.140   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:48.140   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:48.140   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:48.402  9306  9306 D nativeloader: Configuring clns-9 for other apk /data/app/~~Z6A7wAZHHA1kJUVZRZpPzw==/com.example.qingyoucampus-SSy6Rb933cWvKdIB50VQmQ==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~Z6A7wAZHHA1kJUVZRZpPzw==/com.example.qingyoucampus-SSy6Rb933cWvKdIB50VQmQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.qingyoucampus
+06-23 01:46:48.431  9306  9306 I e.qingyoucampus: AssetManager2(0x7c3846a51558) locale list changing from [] to [en-US]
+06-23 01:46:48.478  9306  9306 V GraphicsEnvironment: Currently set values for:
+06-23 01:46:48.478  9306  9306 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+06-23 01:46:48.478  9306  9306 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+06-23 01:46:48.478  9306  9306 V GraphicsEnvironment: com.example.qingyoucampus is not listed in per-application setting
+06-23 01:46:48.492  9306  9306 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+06-23 01:46:48.492  9306  9306 V GraphicsEnvironment: com.example.qingyoucampus is not listed in ANGLE allowlist or settings, returning default
+06-23 01:46:48.493  9306  9306 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+06-23 01:46:48.658   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+06-23 01:46:48.674   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:48.674   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:48.692  9306  9323 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+06-23 01:46:48.715  9306  9306 I e.qingyoucampus: AssetManager2(0x7c3846a59898) locale list changing from [] to [en-US]
+06-23 01:46:48.876  9306  9323 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+06-23 01:46:48.880  9306  9323 I EGL_emulation: Opening libGLESv2_emulation.so
+06-23 01:46:48.956  9306  9306 I e.qingyoucampus: AssetManager2(0x7c3846a59258) locale list changing from [] to [en-US]
+06-23 01:46:48.968  9306  9323 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+06-23 01:46:48.969  9306  9323 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-23 01:46:48.992  9306  9306 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+06-23 01:46:49.048   736  1653 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 01:46:49.143   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:49.143   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:49.146   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:49.384  9306  9306 D CompatChangeReporter: Compat change id reported: 210923482; UID 10226; state: ENABLED
+06-23 01:46:49.492  9306  9306 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+06-23 01:46:49.529  9306  9306 I e.qingyoucampus: hiddenapi: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+06-23 01:46:49.530  9306  9306 I e.qingyoucampus: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+06-23 01:46:49.729  9306  9306 W HWUI    : Unknown dataspace 0
+06-23 01:46:49.794   736  2361 D CoreBackPreview: Window{c21eb08 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@384cc6, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-23 01:46:50.000   736   769 D ActivityManager: sync unfroze 2684 com.android.settings for 10
+06-23 01:46:50.003   736   769 D ActivityManager: sync unfroze 5575 com.android.keychain for 10
+06-23 01:46:50.007   736   769 D ActivityManager: sync unfroze 3499 com.android.dynsystem:dynsystem for 10
+06-23 01:46:50.011   736   769 D ActivityManager: sync unfroze 3458 com.android.dynsystem for 10
+06-23 01:46:50.150   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:50.151   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:50.155   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:50.302  9306  9306 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+06-23 01:46:50.344  9306  9317 I HWUI    : Davey! duration=745ms; Flags=1, FrameTimelineVsyncId=137558, IntendedVsync=4502806531240, Vsync=4503023197898, InputEventId=0, HandleInputStart=4503027012900, AnimationStart=4503027047300, PerformTraversalsStart=4503028145500, DrawStart=4503422568800, FrameDeadline=4502823197906, FrameStartTime=4503026553800, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=4503466838100, SyncStart=4503479267100, IssueDrawCommandsStart=4503479735200, SwapBuffers=4503549011100, FrameCompleted=4503564928300, DequeueBufferDuration=44700, QueueBufferDuration=831000, GpuCompleted=4503564928300, SwapBuffersCompleted=4503553976100, DisplayPresentTime=0, CommandSubmissionCompleted=4503549011100, 
+06-23 01:46:50.348   736   759 I ActivityTaskManager: Displayed com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity for user 0: +4s862ms
+06-23 01:46:50.437   736   857 D CompatChangeReporter: Compat change id reported: 214016041; UID 10226; state: ENABLED
+06-23 01:46:50.438   736   857 I ImeTracker: com.example.qingyoucampus:4ced9655: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+06-23 01:46:50.478  1324  1637 I FontLog : (REDACTED) Received query %s, URI %s
+06-23 01:46:50.480  1324  1637 I FontLog : (REDACTED) Query [%s] resolved to %s
+06-23 01:46:50.504   736   979 I ImeTracker: system_server:dcea889e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+06-23 01:46:50.512  9306  9306 D InsetsController: hide(ime(), fromIme=false)
+06-23 01:46:50.512  9306  9306 I ImeTracker: com.example.qingyoucampus:4ced9655: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+06-23 01:46:50.513   736   762 I ImeTracker: system_server:dcea889e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-23 01:46:50.555  1324  1637 I FontLog : (REDACTED) Fetch %s end status %s
+06-23 01:46:50.560  1130  1130 D BaseDepthController: setSurface:
+06-23 01:46:50.560  1130  1130 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+06-23 01:46:50.560  1130  1130 D BaseDepthController: 	mBaseSurface: null
+06-23 01:46:50.562  1130  1130 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+06-23 01:46:50.583  1324  1634 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.597   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.599   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.599   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.600   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.600   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.601   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.604   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.604   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.605   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.605   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.605   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.614   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.615   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.617   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.618   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.618   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.619   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.621  1462  1462 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+06-23 01:46:50.623   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.623   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.623   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.624   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.624   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.631  1130  1130 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+06-23 01:46:50.631  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+06-23 01:46:50.631  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+06-23 01:46:50.631  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+06-23 01:46:50.636  1130  1130 D StatsLog: LAUNCHER_ONSTOP
+06-23 01:46:50.626   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.652  1130  2393 D GmsPlayProvider: Forcefully shut down the binder channel
+06-23 01:46:50.653   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.667   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.678  1130  1130 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+06-23 01:46:50.696   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.697  1324  1634 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+06-23 01:46:50.704   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.715   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.716   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.716   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.716   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.717   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.717   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.718   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.719  1003  1127 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@6ff1b90
+06-23 01:46:50.727   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.730   736  2151 D CoreBackPreview: Window{fc091b7 u0 Splash Screen com.example.qingyoucampus EXITING}: Setting back callback null
+06-23 01:46:50.732   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.732   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.759   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:50.765   649   726 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:50.827  1462  1462 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+06-23 01:46:50.827  1462  1462 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->jnx, kig->imt, kig->fro, kig->khc, kig->ilu, kig->khg, kig->ilu, kig->lux, kig->ilu, kig->fcb, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->gkl, kig->ilu, kig->ilu, kig->ilu, kig->jvb] takes 57ms
+06-23 01:46:51.063  1462  1462 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.example.qingyoucampus, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+06-23 01:46:51.123  1462  1462 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+06-23 01:46:51.137   736  1920 W PackageConfigPersister: App-specific configuration not found for packageName: com.example.qingyoucampus and userId: 0
+06-23 01:46:51.166   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:51.166   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:51.168   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:51.257  9306  9311 I e.qingyoucampus: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+06-23 01:46:52.103   736  1920 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@bd202cd does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-23 01:46:52.103   736  1920 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+06-23 01:46:52.103   736  1920 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+06-23 01:46:52.103   736  1920 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+06-23 01:46:52.104   736  1920 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+06-23 01:46:52.108   736  1920 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+06-23 01:46:52.112   553   719 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:46:52.116   736  1920 I ActivityTaskManager: START u0 {xflg=0x4 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity} with LAUNCH_MULTIPLE from uid 10226 (sr=24277982) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+06-23 01:46:52.117  1003  1062 V WindowManagerShell: Transition requested (#101): android.os.BinderProxy@b42f184 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=299 effectiveUid=10226 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity } baseActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} topActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity} origActivity=null realActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} numActivities=2 lastActiveTime=4505367 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@12f3d6d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{5228da2 com.example.ckwapp.CkwMainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 101 }
+06-23 01:46:52.124  1003  1062 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+06-23 01:46:52.138   553   553 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:46:52.145   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:52.153   736   979 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+06-23 01:46:52.176   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:52.178   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:52.178   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:52.179   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:52.181   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:53.196   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:53.202   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:53.203   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:53.899  1126  1373 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-23 01:46:54.206   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:54.206   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:54.207   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:54.255  9306  9306 W HWUI    : Image decoding logging dropped!
+06-23 01:46:54.352  9306  9306 W HWUI    : Image decoding logging dropped!
+06-23 01:46:54.424  9306  9306 I Choreographer: Skipped 135 frames!  The application may be doing too much work on its main thread.
+06-23 01:46:54.439   736   849 I InputDispatcher: c21eb08 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity spent 2229ms processing FocusEvent(hasFocus=false)
+06-23 01:46:54.476   736  1920 D CoreBackPreview: Window{a041814 u0 com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aadfeb2, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-23 01:46:55.146   736  1653 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 01:46:55.211   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:55.212   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:55.213   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:55.362  1003  6997 V WindowManagerShell: onTransitionReady(transaction=3161095933999)
+06-23 01:46:55.363  1003  1062 V WindowManagerShell: onTransitionReady (#101) android.os.BinderProxy@b42f184: {id=101 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:46:55.363  1003  1062 V WindowManagerShell:         {m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9496715 u0 com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity)/@0x429da33 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 component=com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}},
+06-23 01:46:55.363  1003  1062 V WindowManagerShell:         {m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{24277982 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity)/@0xcbfa1f0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 component=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}}
+06-23 01:46:55.363  1003  1062 V WindowManagerShell:     ]}
+06-23 01:46:55.364  1003  1062 V WindowManagerShell: Playing animation for (#101) android.os.BinderProxy@b42f184@0
+06-23 01:46:55.364   736   759 I ActivityTaskManager: Displayed com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity for user 0: +3s256ms
+06-23 01:46:55.364  1003  1062 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+06-23 01:46:55.365  1003  1062 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=101 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9496715 u0 com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity)/@0x429da33 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 component=com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}},{m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{24277982 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity)/@0xcbfa1f0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 component=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}}]}
+06-23 01:46:55.365  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@481324d windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ce41102, appThread = android.app.IApplicationThread$Stub$Proxy@3d60a13, debugName = overlayBackTransition }}
+06-23 01:46:55.368   736   759 V WindowManager: Sent Transition (#101) createdAt=06-23 01:46:52.104 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=299 effectiveUid=10226 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity } baseActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} topActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity} origActivity=null realActivity=ComponentInfo{com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity} numActivities=2 lastActiveTime=4505367 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ec93fc1 Task{8bd29bf #299 type=standard A=10226:com.example.qingyoucampus}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{3f10a7b com.example.ckwapp.CkwMainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 101 }
+06-23 01:46:55.368   736   759 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] errorCallbackToken=null taskFragmentOrganizer=null }
+06-23 01:46:55.368  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6e64450, appThread = android.app.IApplicationThread$Stub$Proxy@ebba649, debugName = LauncherToDream }}
+06-23 01:46:55.368  1003  1062 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8063b4e, appThread = android.app.IApplicationThread$Stub$Proxy@d0d346f, debugName = QuickstepLaunchHome }}
+06-23 01:46:55.368  1003  1062 V WindowManagerShell:  Delegate animation for (#101) to null
+06-23 01:46:55.368  1003  1062 V WindowManagerShell: start default transition animation, info = {id=101 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9496715 u0 com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity)/@0x429da33 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 component=com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}},{m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{24277982 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity)/@0xcbfa1f0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 component=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}}]}
+06-23 01:46:55.369  9306  9335 D ProfileInstaller: Installing profile for com.example.qingyoucampus
+06-23 01:46:55.370   736   759 V WindowManager:     info={id=101 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:46:55.370   736   759 V WindowManager:         {m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9496715 u0 com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity)/@0xe811275 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=-1->0 r=-1->0:-1 component=com.example.qingyoucampus/com.example.ckwapp.CkwMainActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}},
+06-23 01:46:55.370   736   759 V WindowManager:         {m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{24277982 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity)/@0xde255ac sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 component=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity opt={t=CUSTOM enterResId=17432576 changeResId=0 exitResId=17432577 mUserId=0}}
+06-23 01:46:55.370   736   759 V WindowManager:     ]}
+06-23 01:46:55.380  9306  9317 I HWUI    : Davey! duration=3200ms; Flags=1, FrameTimelineVsyncId=138644, IntendedVsync=4505423197802, Vsync=4507673197712, InputEventId=0, HandleInputStart=4507679616700, AnimationStart=4507679760700, PerformTraversalsStart=4507680336400, DrawStart=4508325724500, FrameDeadline=4505439864468, FrameStartTime=4507679187200, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=4508483804700, SyncStart=4508485165700, IssueDrawCommandsStart=4508492939300, SwapBuffers=4508607675400, FrameCompleted=4508625476300, DequeueBufferDuration=31400, QueueBufferDuration=340900, GpuCompleted=4508625476300, SwapBuffersCompleted=4508609277300, DisplayPresentTime=-70582689400013720, CommandSubmissionCompleted=4508607675400, 
+06-23 01:46:55.381  9306  9317 I HWUI    : Davey! duration=3201ms; Flags=1, FrameTimelineVsyncId=138644, IntendedVsync=4505423197802, Vsync=4507673197712, InputEventId=0, HandleInputStart=4507679616700, AnimationStart=4507679760700, PerformTraversalsStart=4507680336400, DrawStart=4508610937600, FrameDeadline=4505439864468, FrameStartTime=4507679187200, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=4508611127600, SyncStart=4508612077400, IssueDrawCommandsStart=4508612193500, SwapBuffers=4508613435800, FrameCompleted=4508625436100, DequeueBufferDuration=29800, QueueBufferDuration=340800, GpuCompleted=4508625436100, SwapBuffersCompleted=4508614762300, DisplayPresentTime=0, CommandSubmissionCompleted=4508613435800, 
+06-23 01:46:55.383  9306  9306 I Choreographer: Skipped 56 frames!  The application may be doing too much work on its main thread.
+06-23 01:46:55.383  1003  1062 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@270998f
+06-23 01:46:55.428  9306  9317 I HWUI    : Davey! duration=973ms; Flags=0, FrameTimelineVsyncId=138674, IntendedVsync=4507689864378, Vsync=4508623197674, InputEventId=0, HandleInputStart=4508639968600, AnimationStart=4508640421300, PerformTraversalsStart=4508643834500, DrawStart=4508657477800, FrameDeadline=4508656531006, FrameStartTime=4508635747300, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=4508657710100, SyncStart=4508668701500, IssueDrawCommandsStart=4508669422200, SwapBuffers=4508670816200, FrameCompleted=4508673887200, DequeueBufferDuration=32100, QueueBufferDuration=246500, GpuCompleted=4508673887200, SwapBuffersCompleted=4508672352200, DisplayPresentTime=0, CommandSubmissionCompleted=4508670816200, 
+06-23 01:46:55.428  9306  9317 I HWUI    : Davey! duration=976ms; Flags=0, FrameTimelineVsyncId=138674, IntendedVsync=4507689864378, Vsync=4508623197674, InputEventId=0, HandleInputStart=4508639968600, AnimationStart=4508640421300, PerformTraversalsStart=4508643834500, DrawStart=4508646717000, FrameDeadline=4508656531006, FrameStartTime=4508635747300, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=4508655415900, SyncStart=4508656640200, IssueDrawCommandsStart=4508656868900, SwapBuffers=4508665531000, FrameCompleted=4508667870000, DequeueBufferDuration=104800, QueueBufferDuration=676700, GpuCompleted=4508667637600, SwapBuffersCompleted=4508667870000, DisplayPresentTime=-69624284627558846, CommandSubmissionCompleted=4508665531000, 
+06-23 01:46:55.463   736   857 I ImeTracker: com.example.qingyoucampus:ae29160a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+06-23 01:46:55.470  1462  1462 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043 
+06-23 01:46:55.471   736  1920 I ImeTracker: system_server:ce7d1e63: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+06-23 01:46:55.472  1462  1462 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+06-23 01:46:55.475   736   762 I ImeTracker: system_server:ce7d1e63: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-23 01:46:55.477  1462  1462 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=com.example.qingyoucampus, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+06-23 01:46:55.478  1462  1462 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+06-23 01:46:55.482   736  1920 W PackageConfigPersister: App-specific configuration not found for packageName: com.example.qingyoucampus and userId: 0
+06-23 01:46:55.545  9306  9306 D InsetsController: hide(ime(), fromIme=false)
+06-23 01:46:55.545  9306  9306 I ImeTracker: com.example.qingyoucampus:ae29160a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+06-23 01:46:55.802   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:55.802   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:46:55.898  1003  1062 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#101) android.os.BinderProxy@b42f184@0
+06-23 01:46:55.903   736   759 V WindowManager: Finish Transition (#101): created at 06-23 01:46:52.104 collect-started=0.093ms request-sent=11.6ms started=22.488ms ready=52.963ms sent=3255.216ms commit=27.875ms finished=3798.031ms
+06-23 01:46:55.906  1003  1062 V WindowManagerShell: Track 0 became idle
+06-23 01:46:55.907  1003  1062 V WindowManagerShell: All active transition animations finished
+06-23 01:46:55.986  9306  9306 D VRI[CkwSplashActivity]: visibilityChanged oldVisibility=true newVisibility=false
+06-23 01:46:56.119  9306  9306 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@2164960
+06-23 01:46:56.119   736  2361 D CoreBackPreview: Window{c21eb08 u0 com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity}: Setting back callback null
+06-23 01:46:56.133  9306  9306 D ViewRootImpl: Skipping stats log for color mode
+06-23 01:46:56.211   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:46:56.216   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:56.216   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:56.220   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:57.222   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:57.222   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:57.224   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:58.227   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:58.227   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:58.228   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:59.176   736  1653 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 01:46:59.230   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:59.230   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:46:59.231   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:00.233   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:00.234   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:00.237   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:01.241   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:01.242   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:01.243   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:02.248   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:02.248   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:02.249   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:02.607  1130  1130 I ContextualSearchInvoker: Contextual Search invocation failed: no ContextualSearchManager
+06-23 01:47:02.607  1130  1130 D StatsLog: LAUNCHER_LAUNCH_ASSISTANT_FAILED_SERVICE_ERROR
+06-23 01:47:02.611  1130  1130 D OtherActivityInputConsumer: ACTION_DOWN: mIsDeferredDownTarget=false
+06-23 01:47:02.652  1130  1130 D ContextTracker: Registering callback: com.android.launcher3.LauncherInitListener@d4146b9, reason=OtherActivityInputConsumer.startTouchTrackingForWindowAnimation
+06-23 01:47:02.655  1130  1130 D RecentsView: onGestureAnimationStart - groupedTaskInfo: Desk ID= -1, Desk Display ID=-1, Tasks=[id=299 winMode=fullscreen visReq=true vis=true excluded=false baseIntent=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity], Type=FULLSCREEN, Minimized Task IDs=null
+06-23 01:47:02.668  1130  1130 D RecentsView: showCurrentTask(onGestureAnimationStart) - groupedTaskInfo: Desk ID= -1, Desk Display ID=-1, Tasks=[id=299 winMode=fullscreen visReq=true vis=true excluded=false baseIntent=com.example.qingyoucampus/com.example.ckwapp.CkwSplashActivity], Type=FULLSCREEN, Minimized Task IDs=null
+06-23 01:47:02.690  1130  1130 D RecentsView: reloadIfNeeded - getTasks: 250
+06-23 01:47:02.691  1130  1130 D OtherActivityInputConsumer: startTouchTrackingForWindowAnimation: isRecentsAnimationRunning=false
+06-23 01:47:02.703  1130  1130 I NavHandleLongPressHandler: Contextual Search invocation: touch finished with reason: touch action up
+06-23 01:47:02.704  1130  1130 D OtherActivityInputConsumer: finishTouchTracking: mPassedWindowMoveSlop=false
+06-23 01:47:02.704  1130  1130 D OtherActivityInputConsumer: finishTouchTracking: mInteractionHandler=com.android.quickstep.LauncherSwipeHandlerV2@c2b7f74
+06-23 01:47:02.706  1130  1130 D OtherActivityInputConsumer: finishTouchTracking: ev=MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2360.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=4515761, downTime=4515761, deviceId=-1, source=0x1002, displayId=0, eventId=-725555303 }
+06-23 01:47:02.706  1130  1130 D OtherActivityInputConsumer: finishTouchTracking: mActiveCallbacks=com.android.quickstep.RecentsAnimationCallbacks@bc72512
+06-23 01:47:02.706  1130  1130 D OtherActivityInputConsumer: finishTouchTracking: isRecentsAnimationRunning=false
+06-23 01:47:02.706  1130  1130 D ContextTracker: Unregistering callback: com.android.launcher3.LauncherInitListener@d4146b9, reason=AbsSwipeUpHandler.invalidateHandler
+06-23 01:47:02.708  1130  1130 D OverviewActionsView: updateForGroupedTask() called with: isGroupedTask = [false], canSaveAppPair = [false]
+06-23 01:47:02.708  1130  1130 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+06-23 01:47:02.708  1130  1130 D OverviewActionsView: updateForGroupedTask() called with: isGroupedTask = [false], canSaveAppPair = [false]
+06-23 01:47:02.708  1130  1130 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+06-23 01:47:02.709  1130  1130 D RecentsView: onGestureAnimationEnd - mEnableDrawingLiveTile: false
+06-23 01:47:02.711  1130  1130 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+06-23 01:47:02.711  1130  1130 D StateManager: 	at com.android.quickstep.BaseActivityInterface.onTransitionCancelled(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:57)
+06-23 01:47:02.711  1130  1130 D StateManager: 	at com.android.quickstep.AbsSwipeUpHandler.resetStateForAnimationCancel(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:22)
+06-23 01:47:02.711  1130  1130 D StateManager: 	at com.android.quickstep.AbsSwipeUpHandler.W(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+06-23 01:47:02.717  1003  1062 V ShellRecents: RecentsTransitionHandler.startRecentsTransition
+06-23 01:47:02.717  1003  1062 V WindowManagerShell: Directly starting a new transition type=TO_FRONT wct=WindowContainerTransaction { changes= {} hops= [{pendingIntent: options=Bundle[{android.activity.splashScreenStyle=-1, android.activity.sourceInfo=Supplier{VAL_PARCELABLE@148+104}, android.pendingIntent.backgroundActivityAllowed=3, android:activity.animAbortListener=null, android.activity.transientLaunch=true}]}] errorCallbackToken=null taskFragmentOrganizer=null } handler=com.android.wm.shell.recents.RecentsTransitionHandler@c2e878c
+06-23 01:47:02.720  1130  1130 D RecentsView: applyLoadPlan - taskGroups: [type=SINGLE task=[id=269 windowingMode=0 user=0 lastActiveTime=33954] null, type=SINGLE task=[id=299 windowingMode=1 user=0 lastActiveTime=4505410] null]
+06-23 01:47:02.724   736   762 I ActivityManager: updateOomAdj start time is before than pendingPid added, don't delete it
+06-23 01:47:02.736   553   553 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:47:02.736  1003  1062 V ShellRecents: [56888509] RecentsController.setTransition: id=android.os.BinderProxy@5372c14
+06-23 01:47:02.757  1130  1130 D ViewRootImpl: Skipping stats log for color mode
+06-23 01:47:02.759   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:47:02.759   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:47:02.770  1130  1130 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+06-23 01:47:02.771  1003  1062 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=527
+06-23 01:47:02.782  1130  1130 D BaseDepthController: setSurface:
+06-23 01:47:02.782  1130  1130 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+06-23 01:47:02.782  1130  1130 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x153555a
+06-23 01:47:02.940  1130  1130 D StatsLog: LAUNCHER_ONRESUME
+06-23 01:47:02.943   553   573 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+06-23 01:47:02.956  1003  6997 V WindowManagerShell: onTransitionReady(transaction=3161095934015)
+06-23 01:47:02.957  1003  1062 V WindowManagerShell: onTransitionReady (#102) android.os.BinderProxy@5372c14: {id=102 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:47:02.957  1003  1062 V WindowManagerShell:         {m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x4a932b2 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:47:02.957  1003  1062 V WindowManagerShell:         {m=TO_BACK f=NONE leash=Surface(name=Task=299)/@0x1290203 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:47:02.957  1003  1062 V WindowManagerShell:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0xe64f580 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+06-23 01:47:02.957  1003  1062 V WindowManagerShell:     ]}
+06-23 01:47:02.957  1003  1062 V WindowManagerShell: Playing animation for (#102) android.os.BinderProxy@5372c14@0
+06-23 01:47:02.957  1003  1062 V WindowManagerShell:  try firstHandler com.android.wm.shell.recents.RecentsTransitionHandler@c2e878c
+06-23 01:47:02.957  1003  1062 V ShellRecents: [56888509] RecentsController.start
+06-23 01:47:02.960  1003  1062 V ShellRecents:   not handling home taskId=1
+06-23 01:47:02.964  1003  1062 V ShellRecents:   adding pausing leaf taskId=299 at layer=8
+06-23 01:47:02.986   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.986   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.987   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.987   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.987   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.988   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.988   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.988   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.989   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.989   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.989   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.990   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.993   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.993  1003  1062 V ShellRecents: Applying transaction=3161095934015
+06-23 01:47:02.994   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.994   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.995   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.995   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.995   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.995   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.996   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.998   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.998   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:02.999  1130  1185 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+06-23 01:47:03.000  1003  1062 V ShellRecents: No matching remote found to takeover (#102)
+06-23 01:47:03.000  1003  1062 V ShellSplitScreen: getSplitBoundsForTaskId: expected split bounds for taskId=299 but not found
+06-23 01:47:03.000  1003  1062 V ShellRecents: [56888509] RecentsController.start: calling onAnimationStart with 2 apps
+06-23 01:47:03.006   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.007   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.007   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.007   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.008   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.009   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.009   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.009   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.009   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.011   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.012   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.012   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.012   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.013   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.014   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.014   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.014   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.014   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.015   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.015   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:03.020   736   759 V WindowManager: Sent Transition (#102) createdAt=06-23 01:47:02.719
+06-23 01:47:03.021   736   759 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [{pendingIntent: options=Bundle[{android.activity.splashScreenStyle=-1, android.activity.sourceInfo=android.app.ActivityOptions$SourceInfo@8424047, android.pendingIntent.backgroundActivityAllowed=3, android:activity.animAbortListener=null, android.activity.transientLaunch=true}]}] errorCallbackToken=null taskFragmentOrganizer=null }
+06-23 01:47:03.021   736   759 V WindowManager:     info={id=102 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[
+06-23 01:47:03.021   736   759 V WindowManager:         {WCT{RemoteToken{a2a436 Task{b9ac5d1 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xd203fe3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:47:03.021   736   759 V WindowManager:         {WCT{RemoteToken{ec93fc1 Task{8bd29bf #299 type=standard A=10226:com.example.qingyoucampus}}} m=TO_BACK f=NONE leash=Surface(name=Task=299)/@0xd6da445 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+06-23 01:47:03.021   736   759 V WindowManager:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c8d3377 showWhenLocked=false})/@0x9e13c12 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0}
+06-23 01:47:03.021   736   759 V WindowManager:     ]}
+06-23 01:47:03.025  1003  1062 V WindowManagerShell:  animated by firstHandler
+06-23 01:47:03.032  1130  1130 D OtherActivityInputConsumer: FinishImmediatelyHandler: queuing callback
+06-23 01:47:03.032  1130  1130 D OtherActivityInputConsumer: FinishImmediatelyHandler: running callback
+06-23 01:47:03.034  1003  1062 V ShellRecents: [56888509] RecentsController.finishInner: toHome=false userLeave=false willFinishToHome=false state=0 hasPausingTasks=true reason=requested
+06-23 01:47:03.034  1003  1062 V ShellRecents:   returning to app
+06-23 01:47:03.035  1003  1062 V ShellRecents: [56888509] RecentsController.finishInner: Completing finish
+06-23 01:47:03.036  1003  1062 V ShellRecents: [56888509] RecentsController.cleanup
+06-23 01:47:03.036  1003  1062 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#102) android.os.BinderProxy@5372c14@0
+06-23 01:47:03.052   736   759 V WindowManager: Finish Transition (#102): created at 06-23 01:47:02.719 collect-started=0.215ms started=2.182ms ready=52.295ms sent=227.542ms commit=66.644ms finished=332.399ms
+06-23 01:47:03.067  1003  1062 V WindowManagerShell: Track 0 became idle
+06-23 01:47:03.067  1003  1062 V WindowManagerShell: All active transition animations finished
+06-23 01:47:03.067  1003  1062 V ShellRecents: [56888509] RecentsController.finishInner: calling finish callback
+06-23 01:47:03.069  1130  1130 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+06-23 01:47:03.071  1130  1130 W SplitSelectStateCtor: Missing session instanceIds
+06-23 01:47:03.071  1130  1130 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+06-23 01:47:03.072  1003  1062 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=false, height=527
+06-23 01:47:03.082   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:47:03.093  1130  1130 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+06-23 01:47:03.097  1579  1712 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+06-23 01:47:03.097  1579  1712 I AiAiEcho: EchoTargets: 
+06-23 01:47:03.097  1579  1712 I AiAiEcho: Filtered by AiAi flag check: 
+06-23 01:47:03.097  1579  1712 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+06-23 01:47:03.099  1579  1712 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+06-23 01:47:03.123  1130  1130 D BaseDepthController: setSurface:
+06-23 01:47:03.123  1130  1130 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+06-23 01:47:03.123  1130  1130 D BaseDepthController: 	mBaseSurface: null
+06-23 01:47:03.123  1130  1130 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+06-23 01:47:03.123  1130  1130 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+06-23 01:47:03.123  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+06-23 01:47:03.123  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+06-23 01:47:03.123  1130  1130 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+06-23 01:47:03.124  1130  1130 D StatsLog: LAUNCHER_ONSTOP
+06-23 01:47:03.124  1130  2393 D GmsPlayProvider: Forcefully shut down the binder channel
+06-23 01:47:03.124  1130  1130 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+06-23 01:47:03.127   736   948 D BackgroundInstallControlService: Package event received: 0
+06-23 01:47:03.176  1579  1712 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+06-23 01:47:03.181  1130  1130 D SsBaseTemplateCard: No text view can be set up
+06-23 01:47:03.181  1130  1130 D SsBaseTemplateCard: Passed-in item info is null
+06-23 01:47:03.181  1130  1130 D SsBaseTemplateCard: Passed-in item info is null
+06-23 01:47:03.181  1130  1130 D SsBaseTemplateCard: Passed-in item info is null
+06-23 01:47:03.182  1130  1130 I SsBaseTemplateCard: Secondary card pane is null
+06-23 01:47:03.250   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:03.251   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:03.252   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:03.907  1126  1373 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-23 01:47:04.257   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:04.257   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:04.259   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:05.262   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:05.262   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:05.264   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:06.059   736  1653 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 01:47:06.268   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:06.268   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:06.271   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:06.692  9306  9312 W e.qingyoucampus: Cleared Reference was only reachable from finalizer (only reported once)
+06-23 01:47:07.275   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:07.275   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:07.277   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:08.280   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:08.281   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:08.281   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:09.284   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:09.284   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:09.285   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:10.045   736   840 D ActivityManager: freezing 2684 com.android.settings
+06-23 01:47:10.047   736   840 D ActivityManager: freezing 5575 com.android.keychain
+06-23 01:47:10.048   736   840 D ActivityManager: freezing 3499 com.android.dynsystem:dynsystem
+06-23 01:47:10.049   736   840 D ActivityManager: freezing 3458 com.android.dynsystem
+06-23 01:47:10.288   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:10.288   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:10.288   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:11.291   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:11.291   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:11.291   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:11.782   736   958 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:11.787   736   958 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:11.797   736   958 D androidtc: Initializing SystemTextClassifier, type = System
+06-23 01:47:11.818   736   958 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:11.819  1579  1757 I AiAiTranslate: C2T - not in a conversation
+06-23 01:47:11.823  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:11.828  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:11.829  1579  1579 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {df2eb272-ad47-4f28-ba9e-df75ada989a0}
+06-23 01:47:11.835  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:11.836  1579  1757 I AiAiTranslate: C2T - not in a conversation
+06-23 01:47:12.134  1579  1803 I AiAiTextClassifier: GenerateLinks did not find valid links, returning empty result
+06-23 01:47:12.136   736   959 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:12.136  1579  1757 W AiAiClearcutLogger: Trying to use Clearcut counters (disabled via policy). [CONTEXT ratelimit_period="1 HOURS" skipped=2 ]
+06-23 01:47:12.139  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:12.296   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:12.297   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:12.298   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:13.085   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.085   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.086   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.086   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.086   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.086   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.086   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.087   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.088   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.089   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.089   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.089   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.090   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.091   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.092   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.093   736   762 W IPCThreadState: Sending oneway calls to frozen process.
+06-23 01:47:13.294  1603  1613 I IPCThreadState: oneway function results for code 2 on binder at 0x7c39f6a77490 will be dropped but finished with status UNKNOWN_TRANSACTION
+06-23 01:47:13.301   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:13.301   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:13.303   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:13.308  5670  5670 W TimedProcessReaper: Memory state is: 300
+06-23 01:47:13.906  1126  1373 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-23 01:47:14.307   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:14.307   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:14.309   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:15.312   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:15.312   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:15.313   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:16.317   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:16.317   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:16.319   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:17.323   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:17.324   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:17.324   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:18.327   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:18.327   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:18.328   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:19.330   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:19.330   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:19.331   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:20.336   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:20.336   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:20.337   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:21.340   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:21.340   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:21.341   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:22.344   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:22.345   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:22.345   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:23.306   736   840 D ActivityManager: freezing 5670 com.google.android.googlequicksearchbox:search
+06-23 01:47:23.348   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:23.348   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:23.349   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:23.906  1126  1373 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-23 01:47:24.352   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:24.353   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:24.353   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:25.207   736   958 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:25.243   736   958 D androidtc: Initializing SystemTextClassifier, type = System
+06-23 01:47:25.247  1579  1579 I AiAiTextClassifier: onCreateTextClassificationSession = TextClassificationSessionId {59c9cff8-5676-4d7e-85f9-bb00b81b9825}
+06-23 01:47:25.247  1579  1757 I AiAiTranslate: C2T - not in a conversation
+06-23 01:47:25.247   736   958 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:25.251  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:25.263  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:25.265  1579  1757 I AiAiTranslate: C2T - not in a conversation
+06-23 01:47:25.379  1579  1803 I AiAiTextClassifier: GenerateLinks did not find valid links, returning empty result
+06-23 01:47:25.382   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:25.383   736   959 E ClipboardService: Denying clipboard access to com.android.chrome, application is not in focus nor is it a system service for user 0
+06-23 01:47:25.383   736  2800 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:25.384   736   979 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:25.393  1003  1003 I ClipboardListener: Clipboard overlay suppressed.
+06-23 01:47:26.388   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:26.388   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:26.390   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:27.394   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:27.394   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:27.395   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:27.613  1603  2059 I bbax    : (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+06-23 01:47:28.398   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:28.399   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:28.400   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:29.403   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:29.403   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:29.404   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:30.418   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:30.422   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:30.423   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:31.427   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:31.427   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:31.428   736  2361 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:32.431   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:32.431   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:32.433   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:33.437   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:33.437   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:33.439   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:33.922  1126  1373 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+06-23 01:47:34.442   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:34.442   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:34.443   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:35.447   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:35.449   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:35.451   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:36.459   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:36.460   736  1920 W BestClock: java.time.DateTimeException: No network time available
+06-23 01:47:36.463   736  1920 W BestClock: java.time.DateTimeException: No network time available

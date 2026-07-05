@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 页面边距 -->
+    <dimen name="spacing_screen_horizontal">16dp</dimen>
+    <dimen name="spacing_screen_vertical">16dp</dimen>
+
+    <!-- 内容间距 -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+
+    <!-- 圆角 -->
+    <dimen name="corner_sm">4dp</dimen>
+    <dimen name="corner_md">8dp</dimen>
+    <dimen name="corner_lg">12dp</dimen>
+    <dimen name="corner_xl">16dp</dimen>
+
+    <!-- 控件高度 -->
+    <dimen name="height_button">48dp</dimen>
+    <dimen name="height_button_small">40dp</dimen>
+    <dimen name="height_input">52dp</dimen>
+    <dimen name="height_toolbar">56dp</dimen>
+    <dimen name="height_bottom_nav">56dp</dimen>
+
+    <!-- 图标 -->
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+
+    <!-- ViewPager 指示器 -->
+    <dimen name="intro_dot_size">10dp</dimen>
+    <dimen name="intro_dot_margin">6dp</dimen>
+
+    <!-- FAB 边距 -->
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- 阴影高度 -->
+    <dimen name="elevation_card">2dp</dimen>
+    <dimen name="elevation_fab">6dp</dimen>
+    <dimen name="elevation_nav">8dp</dimen>
+    <dimen name="elevation_toolbar">4dp</dimen>
+</resources>

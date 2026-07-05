@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 内部存储：/data/data/包名/files/images/ -->
+    <files-path
+        name="images"
+        path="images/" />
+
+    <!-- 外部存储：Pictures/青柚校园/ -->
+    <external-files-path
+        name="external_images"
+        path="Pictures/" />
+
+    <!-- 缓存目录 -->
+    <cache-path
+        name="cache"
+        path="images/" />
+</paths>

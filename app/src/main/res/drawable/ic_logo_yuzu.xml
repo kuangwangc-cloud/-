@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- 柚子果身（绿色渐变主圆形） -->
+    <path
+        android:fillColor="#7BC67E"
+        android:fillType="nonZero"
+        android:pathData="M100,170 C145,170 175,140 178,105 C180,70 155,42 130,35 C118,32 100,30 100,30 C100,30 82,32 70,35 C45,42 20,70 22,105 C25,140 55,170 100,170Z" />
+
+    <!-- 柚子高光 -->
+    <path
+        android:fillColor="#8FD893"
+        android:fillType="nonZero"
+        android:pathData="M100,170 C135,170 160,145 163,112 C150,140 125,155 100,155 C75,155 50,140 37,112 C40,145 65,170 100,170Z" />
+
+    <!-- 柚子顶部绿色叶子 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:fillType="nonZero"
+        android:pathData="M100,30 C97,18 92,8 88,5 C86,10 87,18 90,25 C86,14 83,10 80,8 C82,14 84,22 87,30Z" />
+
+    <path
+        android:fillColor="#388E3C"
+        android:fillType="nonZero"
+        android:pathData="M100,30 C103,18 108,8 112,5 C114,10 113,18 110,25 C114,14 117,10 120,8 C118,14 116,22 113,30Z" />
+
+    <!-- 叶子中脉 -->
+    <path
+        android:fillColor="#2E7D32"
+        android:fillType="nonZero"
+        android:pathData="M100,8 L100,30"
+        android:strokeWidth="1.5" />
+
+    <!-- 叶子交汇处小圆 -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M97,30 C97,28.3 98.3,27 100,27 C101.7,27 103,28.3 103,30 C103,31.7 101.7,33 100,33 C98.3,33 97,31.7 97,30Z" />
+
+    <!-- 左眼 -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M78,95 C78,88 84,82 90,82 C86,87 85,93 87,98 C82,96 78,95 78,95Z" />
+
+    <!-- 右眼 -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M122,95 C122,88 116,82 110,82 C114,87 115,93 113,98 C118,96 122,95 122,95Z" />
+
+    <!-- 微笑嘴巴 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M85,120 Q100,142 115,120"
+        android:strokeWidth="3"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+
+    <!-- 腮红 -->
+    <path
+        android:fillColor="#66BB6A"
+        android:fillAlpha="0.4"
+        android:pathData="M70,110 C70,106 74,102 78,105 C78,109 74,113 70,110Z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:fillAlpha="0.4"
+        android:pathData="M130,110 C130,106 126,102 122,105 C122,109 126,113 130,110Z" />
+
+    <!-- APP名称：青柚校园（底部弧形文字效果用简写） -->
+    <!-- QYou 标记 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="nonZero"
+        android:pathData="M75,150 L80,160 L85,150 L85,162 L88,162 L88,148 L83,158 L78,148 L73,148 L73,162 L76,162Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,148 L95,162 L105,162 L105,159 L98,159 L98,156 L104,156 L104,153 L98,153 L98,151 L105,151 L105,148Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="nonZero"
+        android:pathData="M108,148 C113,148 118,151 118,155 C118,159 113,162 108,162 C103,162 98,159 98,155 C98,151 103,148 108,148Z M108,159 C111,159 115,157 115,155 C115,153 111,151 108,151 C105,151 101,153 101,155 C101,157 105,159 108,159Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M121,148 L121,162 L131,162 L131,159 L124,159 L124,156 L130,156 L130,153 L124,153 L124,151 L131,151 L131,148Z" />
+</vector>

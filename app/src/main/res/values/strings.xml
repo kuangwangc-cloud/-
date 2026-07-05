@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">青柚校园</string>
+    <string name="app_name_splash">青柚校园</string>
+    <string name="splash_slogan">青春打卡，不负时光</string>
+    <string name="splash_logo_desc">青柚校园Logo</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_checkin">打卡</string>
+    <string name="tab_news">资讯</string>
+    <string name="tab_media">影音</string>
+    <string name="tab_mine">我的</string>
+
+    <!-- FAB -->
+    <string name="fab_checkin_desc">签到打卡</string>
+
+    <!-- 打卡页 -->
+    <string name="label_checkin_type">打卡类型</string>
+    <string name="type_routine">作息打卡</string>
+    <string name="type_study">学习打卡</string>
+    <string name="type_sport">运动打卡</string>
+    <string name="label_remark">打卡备注</string>
+    <string name="hint_remark">记录今日状态…</string>
+    <string name="label_photo">打卡配图</string>
+    <string name="hint_photo">点击上传图片</string>
+    <string name="desc_photo">打卡配图预览</string>
+    <string name="btn_submit_checkin">提交打卡</string>
+    <string name="checkin_card_empty">还没有打卡记录</string>
+    <string name="checkin_card_empty_hint">点击右下角 + 按钮开始打卡吧~</string>
+    <string name="checkin_today_checked">今日已打卡</string>
+    <string name="checkin_today_unchecked">今天还没打卡哦</string>
+    <string name="checkin_streak_label">连续打卡</string>
+    <string name="checkin_trend_title">打卡趋势</string>
+    <string name="checkin_trend_subtitle">近7天打卡统计</string>
+    <string name="checkin_category_title">打卡分类</string>
+    <string name="checkin_category_subtitle">选择标签筛选打卡记录</string>
+    <string name="checkin_category_all">全部</string>
+    <string name="checkin_record_title">打卡记录</string>
+
+    <!-- 资讯页 -->
+    <string name="news_load_hint">暂无资讯，下拉刷新试试~</string>
+    <string name="news_banner_title">校园资讯头条</string>
+
+    <!-- 影音页 -->
+    <string name="media_title">校园之声</string>
+    <string name="media_artist">青柚FM</string>
+    <string name="media_prev">上一曲</string>
+    <string name="media_next">下一曲</string>
+    <string name="media_play">播放</string>
+    <string name="media_pause">暂停</string>
+    <string name="media_playlist_title">校园之声 · 歌单</string>
+    <string name="media_video_title">短视频推荐</string>
+    <string name="media_video_more">观看更多视频</string>
+
+    <!-- 曲目标题 -->
+    <string name="track_title_1">校园轻音乐（曲目一）</string>
+    <string name="track_title_2">校园轻音乐（曲目二）</string>
+
+    <!-- 播放状态 -->
+    <string name="status_playing">正在播放…</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_error">播放出错</string>
+    <string name="status_click_to_play">点击播放开始收听</string>
+
+    <!-- 提示消息 -->
+    <string name="msg_first_track">已经是第一曲了</string>
+    <string name="msg_switch_track">切换到：%1$s</string>
+    <string name="msg_next_track">下一曲：%1$s</string>
+    <string name="msg_audio_load_fail">音频文件加载失败</string>
+    <string name="msg_play_error">播放出错 (what=%1$d, extra=%2$d)</string>
+
+    <!-- 时间格式 -->
+    <string name="time_zero">00:00</string>
+    <string name="format_track_index">%1$d/%2$d</string>
+    <string name="format_record_count">共%1$d条</string>
+    <string name="format_track_count">共%1$d首</string>
+    <string name="format_video_count">共%1$d个</string>
+
+    <!-- 视频页 -->
+    <string name="video_title">影音播放</string>
+    <string name="video_prev">上一视频</string>
+    <string name="video_next">下一视频</string>
+
+    <!-- 功能介绍页 -->
+    <string name="intro_start">开始使用</string>
+    <string name="intro_skip">跳过</string>
+
+    <!-- 影音播放页（新版） -->
+    <string name="media_play_title">影音播放</string>
+    <string name="media_mode_audio">🎵 音频</string>
+    <string name="media_mode_video">🎬 视频</string>
+    <string name="video_play_title">视频播放</string>
+    <string name="media_load_fail">加载失败，请检查网络</string>
+    <string name="media_permission_denied">通知权限被拒绝，后台播放通知将不会显示</string>
+    <string name="media_video_loading">视频加载中…</string>
+    <string name="media_format_track_index">%1$d / %2$d</string>
+
+    <!-- 打卡统计页（新版 · Xx前缀） -->
+    <string name="checkin_stat_line_title">打卡趋势</string>
+    <string name="checkin_stat_bar_title">打卡类型分布</string>
+    <string name="checkin_stat_history_title">打卡记录</string>
+    <string name="checkin_stat_empty">暂无打卡数据</string>
+    <string name="checkin_stat_empty_hint">从打卡页添加记录后即可查看统计~</string>
+    <string name="checkin_stat_loading">加载中…</string>
+    <string name="checkin_stat_error_load">数据加载失败，请重试</string>
+
+    <!-- 关于页 -->
+    <string name="about_title">关于青柚校园</string>
+    <string name="about_back">返回</string>
+
+    <!-- 关于页（新版 · Xx 前缀） -->
+    <string name="about_intro_title">项目简介</string>
+    <string name="about_feature_checkin">✅ 智能打卡 — 作息/学习/运动，三大类型随心记录</string>
+    <string name="about_feature_news">📰 校园资讯 — 实时获取最新通知与活动公告</string>
+    <string name="about_feature_media">🎵 影音娱乐 — 校园广播在线收听，视频随时播放</string>
+    <string name="about_feature_stat">📊 数据统计 — 折线图 + 柱状图，可视化追踪成长轨迹</string>
+    <string name="about_tech_title">技术栈</string>
+    <string name="about_dev_title">开发信息</string>
+    <string name="about_dev_name_label">开发者</string>
+    <string name="about_dev_name">青柚校园团队</string>
+    <string name="about_dev_github_label">GitHub</string>
+    <string name="about_dev_github">点击查看项目主页 →</string>
+    <string name="about_dev_contact_label">联系方式</string>
+    <string name="about_dev_contact">📧 qingyoucampus@example.com</string>
+    <string name="about_version_title">版本信息</string>
+    <string name="about_version_number">v1.0.0</string>
+    <string name="about_version_build">Build 1</string>
+    <string name="about_version_date">发布日期：2026年6月</string>
+    <string name="about_copyright">© 2026 青柚校园 版权所有 · All Rights Reserved</string>
+    <string name="about_btn_feedback">✉️  意见反馈</string>
+    <string name="about_feedback_hint">请在此描述您的意见或建议：</string>
+
+    <!-- 登录注册页 -->
+    <string name="login_logo_desc">青柚校园Logo</string>
+    <string name="login_subtitle">青春打卡，不负时光</string>
+    <string name="login_tab_login">登录</string>
+    <string name="login_tab_register">注册</string>
+    <string name="login_username_hint">用户名</string>
+    <string name="login_email_hint">邮箱（选填）</string>
+    <string name="login_password_hint">密码</string>
+    <string name="login_confirm_password_hint">确认密码</string>
+    <string name="login_btn_login">登  录</string>
+    <string name="login_btn_register">注  册</string>
+
+    <!-- 登录注册 · 错误提示 -->
+    <string name="login_error_username_empty">请输入用户名</string>
+    <string name="login_error_username_short">用户名至少2个字符</string>
+    <string name="login_error_username_invalid">用户名仅支持中英文、数字和下划线</string>
+    <string name="login_error_email_invalid">邮箱格式不正确</string>
+    <string name="login_error_password_empty">请输入密码</string>
+    <string name="login_error_password_short">密码至少6位</string>
+    <string name="login_error_password_mismatch">两次密码不一致</string>
+
+    <!-- 登录注册 · 结果提示 -->
+    <string name="login_success">欢迎回来，%1$s！</string>
+    <string name="login_fail">用户名或密码错误，请重试</string>
+    <string name="register_success">注册成功，正在跳转…</string>
+    <string name="register_username_exists">该用户名已被注册，请换一个</string>
+    <string name="register_fail">注册失败，请重试</string>
+
+    <!-- 主页 · 退出登录 -->
+    <string name="menu_logout">退出登录</string>
+    <string name="logout_confirm_title">退出登录</string>
+    <string name="logout_confirm_message">确定要退出当前账号吗？</string>
+    <string name="logout_confirm_yes">确定</string>
+    <string name="logout_confirm_no">取消</string>
+    <string name="logout_success">已退出登录</string>
+</resources>

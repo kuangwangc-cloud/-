@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 文字样式 -->
+
+    <!-- 大标题：页面顶部主标题，20sp 加粗 -->
+    <style name="TextAppearance.CKWApp.Headline" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <!-- 标题：列表/卡片标题，18sp 半粗 -->
+    <style name="TextAppearance.CKWApp.Title" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- 副标题：区块标题，16sp 中等 -->
+    <style name="TextAppearance.CKWApp.Subtitle" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <!-- 正文：常规内容文字，14sp -->
+    <style name="TextAppearance.CKWApp.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <!-- 次要正文：辅助信息，14sp 灰色 -->
+    <style name="TextAppearance.CKWApp.Body2" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- 说明文字：提示/时间戳，12sp 浅灰 -->
+    <style name="TextAppearance.CKWApp.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+    </style>
+
+    <!-- 按钮文字：主色按钮上的白色文字，16sp 半粗 -->
+    <style name="TextAppearance.CKWApp.Button" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 卡片样式 -->
+
+    <!-- 基础卡片：白色圆角，轻阴影，水波纹点击 -->
+    <style name="Widget.CKWApp.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardMaxElevation">4dp</item>
+        <item name="contentPadding">16dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">0.5dp</item>
+        <item name="rippleColor">@color/primary_light</item>
+        <item name="android:checkable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- 选中态卡片：主色描边 + 加高阴影（用于列表选择高亮） -->
+    <style name="Widget.CKWApp.CardView.Checked" parent="Widget.CKWApp.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cardBackgroundColor">@color/primary_surface</item>
+    </style>
+
+    <!-- 可点击卡片：增加按压态阴影变化 -->
+    <style name="Widget.CKWApp.CardView.Clickable" parent="Widget.CKWApp.CardView">
+        <item name="cardElevation">1dp</item>
+        <item name="cardMaxElevation">6dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- 按钮样式 -->
+
+    <!-- 按钮基类 -->
+    <style name="Widget.CKWApp.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <!-- 主色填充按钮：青柚绿底白字 -->
+    <style name="Widget.CKWApp.Button.Primary" parent="Widget.CKWApp.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="rippleColor">@color/primary_dark</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+    </style>
+
+    <!-- 辅助色填充按钮：暖橙底白字（用于次重点操作） -->
+    <style name="Widget.CKWApp.Button.Secondary" parent="Widget.CKWApp.Button">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="rippleColor">@color/secondary_dark</item>
+        <item name="android:textColor">@color/text_on_secondary</item>
+    </style>
+
+    <!-- 描边按钮：白底 + 主色边框 + 主色文字 -->
+    <style name="Widget.CKWApp.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="rippleColor">@color/primary_light</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- 小按钮：高度40dp，用于表单内/行内操作 -->
+    <style name="Widget.CKWApp.Button.Small" parent="Widget.CKWApp.Button.Primary">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="cornerRadius">6dp</item>
+    </style>
+
+    <!-- 输入框样式 -->
+
+    <!-- TextInputLayout 容器：统一间距、提示色、错误色 -->
+    <style name="Widget.CKWApp.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxStrokeColor">@color/outline</item>
+        <item name="boxBackgroundColor">@color/white</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="errorTextColor">@color/error</item>
+        <item name="errorIconDrawable">@null</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+
+    <!-- 输入框文字：14sp，行高舒适 -->
+    <style name="Widget.CKWApp.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <!-- 悬浮按钮 FAB -->
+
+    <style name="Widget.CKWApp.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="rippleColor">@color/secondary_dark</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+        <item name="hoveredFocusedTranslationZ">8dp</item>
+        <item name="pressedTranslationZ">10dp</item>
+        <item name="fabSize">normal</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.CKWApp.FAB</item>
+    </style>
+
+    <!-- FAB 圆角形状基类（AAPT2 链接必需） -->
+    <style name="ShapeAppearance.CKWApp" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <!-- FAB 圆角形状（12dp 超椭圆感） -->
+    <style name="ShapeAppearance.CKWApp.FAB" parent="ShapeAppearance.CKWApp">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <!-- 底部导航栏 -->
+
+    <style name="Widget.CKWApp.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/surface</item>
+        <item name="elevation">8dp</item>
+        <item name="itemIconTint">@drawable/nav_item_color_selector</item>
+        <item name="itemTextColor">@drawable/nav_item_color_selector</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.CKWApp.BottomNav.Active</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.CKWApp.BottomNav.Inactive</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemRippleColor">@color/primary_light</item>
+        <item name="itemPaddingTop">4dp</item>
+        <item name="itemPaddingBottom">4dp</item>
+    </style>
+
+    <!-- 底部导航激活态文字：12sp 主色加粗 -->
+    <style name="TextAppearance.CKWApp.BottomNav.Active" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 底部导航非激活态文字：12sp 灰色 -->
+    <style name="TextAppearance.CKWApp.BottomNav.Inactive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+    </style>
+
+    <!-- 标签/徽章样式 -->
+
+    <style name="Widget.CKWApp.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipCornerRadius">6dp</item>
+        <item name="chipBackgroundColor">@color/surface_variant</item>
+        <item name="chipStrokeColor">@color/outline</item>
+        <item name="chipStrokeWidth">0.5dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="rippleColor">@color/primary_light</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- 选中态标签 -->
+    <style name="Widget.CKWApp.Chip.Checked" parent="Widget.CKWApp.Chip">
+        <item name="chipBackgroundColor">@color/primary_surface</item>
+        <item name="chipStrokeColor">@color/primary</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 单选框 -->
+
+    <style name="Widget.CKWApp.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- 页面转场动画 -->
+
+    <!-- Activity 全局过渡动画 -->
+    <style name="Animation.CKWApp.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+        <item name="android:taskOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:taskCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:taskCloseExitAnimation">@anim/fade_out</item>
+    </style>
+
+    <!-- Fragment / ViewPager 滑动过渡 -->
+    <style name="Animation.CKWApp.Slide" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_out_right</item>
+    </style>
+
+    <!-- 技术栈小标签 -->
+
+    <!-- 标签基类 -->
+    <style name="Widget.CKWApp.Tag" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- 主色标签：浅绿底 + 主色文字 + 主色描边 -->
+    <style name="Widget.CKWApp.Tag.Primary" parent="Widget.CKWApp.Tag">
+        <item name="android:background">@drawable/bg_tag_primary</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <!-- 辅助色标签：浅橙底 + 辅助色文字 + 辅助色描边 -->
+    <style name="Widget.CKWApp.Tag.Accent" parent="Widget.CKWApp.Tag">
+        <item name="android:background">@drawable/bg_tag_accent</item>
+        <item name="android:textColor">@color/secondary_dark</item>
+    </style>
+
+    <!-- ProgressBar 样式 -->
+
+    <style name="Widget.CKWApp.ProgressBar" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/primary_light</item>
+        <item name="indicatorSize">24dp</item>
+        <item name="trackThickness">2.5dp</item>
+    </style>
+
+</resources>

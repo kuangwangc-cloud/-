@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    打卡统计页 · RecyclerView 历史列表 Item 布局
+    
+    结构：
+    ┌─────────────────────────────────────────────┐
+    │ ▎  06月21日  周日          ✅ 已打卡         │
+    │ ▎  学习打卡  09:00                           │
+    │ ▎  备注：背了50个单词                        │
+    └─────────────────────────────────────────────┘
+    
+    左色条 + 日期/星期 + 时间 + 类型标签 + 备注 + 完成状态
+-->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.CKWApp.CardView.Clickable"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_sm"
+    app:contentPadding="0dp"
+    app:cardCornerRadius="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:minHeight="64dp">
+
+        <!-- 左侧类型色条（4dp 宽，充满高度） -->
+        <View
+            android:id="@+id/view_type_bar"
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:background="@color/primary"
+            tools:background="#48BB78" />
+
+        <!-- 右侧内容区 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/spacing_md"
+            android:paddingVertical="10dp">
+
+            <!-- 第一行：日期 · 星期 ─────── 完成状态（居右） -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_item_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="6月21日"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="6月21日" />
+
+                <TextView
+                    android:id="@+id/tv_item_weekday"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="周日"
+                    android:textColor="@color/text_tertiary"
+                    android:textSize="12sp"
+                    tools:text="周日" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <!-- 完成状态标签 -->
+                <TextView
+                    android:id="@+id/tv_item_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✅ 已打卡"
+                    android:textColor="@color/primary"
+                    android:textSize="12sp"
+                    android:background="@drawable/bg_edittext"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    tools:text="✅ 已打卡" />
+
+            </LinearLayout>
+
+            <!-- 第二行：类型标签 + 时间 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv_item_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="学习打卡"
+                    android:textColor="@color/primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:background="@color/primary_surface"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    tools:text="学习打卡" />
+
+                <TextView
+                    android:id="@+id/tv_item_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:text="09:00"
+                    android:textColor="@color/text_tertiary"
+                    android:textSize="12sp"
+                    tools:text="09:00" />
+
+            </LinearLayout>
+
+            <!-- 第三行：备注（可选，有备注时显示） -->
+            <TextView
+                android:id="@+id/tv_item_remark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="备注：背了50个单词"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="备注：背了50个单词" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

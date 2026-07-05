@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_screen_horizontal"
+        android:paddingBottom="80dp">
+
+        <!-- 音频歌单 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_media"
+                android:tint="@color/primary"
+                android:contentDescription="歌单图标" />
+
+            <TextView
+                style="@style/TextAppearance.CKWApp.Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:layout_weight="1"
+                android:text="校园之声 · 歌单" />
+
+            <TextView
+                android:id="@+id/tv_track_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextAppearance.CKWApp.Caption"
+                android:text="共2首" />
+        </LinearLayout>
+
+        <!-- 歌单横向 RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_track_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:nestedScrollingEnabled="false"
+            android:orientation="horizontal" />
+
+        <!-- 当前播放控制 -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_player"
+            style="@style/Widget.CKWApp.CardView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            app:cardBackgroundColor="@color/primary_surface">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <!-- 封面 + 曲目信息 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/iv_album"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:background="@drawable/bg_edittext"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="专辑封面"
+                        android:layout_marginEnd="@dimen/spacing_md" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tv_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            style="@style/TextAppearance.CKWApp.Subtitle"
+                            android:text="校园之声"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:foreground="?attr/selectableItemBackground" />
+
+                        <TextView
+                            android:id="@+id/tv_artist"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            style="@style/TextAppearance.CKWApp.Body2"
+                            android:layout_marginTop="2dp"
+                            android:text="青柚FM" />
+
+                        <TextView
+                            android:id="@+id/tv_track_index"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            style="@style/TextAppearance.CKWApp.Caption"
+                            android:layout_marginTop="2dp"
+                            android:text="1/2" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 播放状态文本 -->
+                <TextView
+                    android:id="@+id/tv_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    style="@style/TextAppearance.CKWApp.Caption"
+                    android:text="点击播放开始收听" />
+
+                <!-- 进度条 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_progress"
+                        android:layout_width="42dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/time_zero"
+                        style="@style/TextAppearance.CKWApp.Caption" />
+
+                    <SeekBar
+                        android:id="@+id/sb_progress"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_weight="1"
+                        android:max="100"
+                        android:progressTint="@color/primary"
+                        android:thumbTint="@color/primary" />
+
+                    <TextView
+                        android:id="@+id/tv_duration"
+                        android:layout_width="42dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/time_zero"
+                        style="@style/TextAppearance.CKWApp.Caption" />
+                </LinearLayout>
+
+                <!-- 播放控制按钮栏 -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/btn_prev"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/media_prev"
+                        android:src="@drawable/ic_notify_prev"
+                        android:tint="@color/text_secondary" />
+
+                    <ImageButton
+                        android:id="@+id/btn_play"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:layout_marginHorizontal="20dp"
+                        android:background="@drawable/bg_edittext"
+                        android:backgroundTint="@color/primary"
+                        android:contentDescription="@string/media_play"
+                        android:src="@drawable/ic_notify_play"
+                        android:tint="@android:color/white" />
+
+                    <ImageButton
+                        android:id="@+id/btn_next"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/media_next"
+                        android:src="@drawable/ic_notify_next"
+                        android:tint="@color/text_secondary" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 短视频区块 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:alpha="0.7"
+                android:src="@drawable/ic_notify_play"
+                android:tint="@color/secondary"
+                android:contentDescription="视频图标" />
+
+            <TextView
+                style="@style/TextAppearance.CKWApp.Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:layout_weight="1"
+                android:text="短视频" />
+
+            <TextView
+                android:id="@+id/tv_video_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextAppearance.CKWApp.Caption"
+                android:text="共4个" />
+        </LinearLayout>
+
+        <!-- 内嵌视频播放器卡片 -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_video_player"
+            style="@style/Widget.CKWApp.CardView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_md"
+            app:cardBackgroundColor="#000000">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- VideoView -->
+                <VideoView
+                    android:id="@+id/vv_inline"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp" />
+
+                <!-- 加载指示器 -->
+                <ProgressBar
+                    android:id="@+id/pb_video_loading"
+                    style="?android:attr/progressBarStyleLarge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:indeterminateTint="@color/white"
+                    android:visibility="gone" />
+
+                <!-- 播放按钮覆盖层（未播放时显示） -->
+                <ImageView
+                    android:id="@+id/iv_video_play_overlay"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center"
+                    android:alpha="0.9"
+                    android:src="@drawable/ic_notify_play"
+                    android:tint="@color/white"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="播放视频" />
+
+                <!-- 视频标题覆盖 -->
+                <TextView
+                    android:id="@+id/tv_video_now_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:background="#99000000"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:padding="10dp"
+                    android:text="点击下方视频卡片播放"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 短视频卡片网格 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_video_list"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:nestedScrollingEnabled="false" />
+
+        <!-- 观看更多按钮 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_video"
+            style="@style/Widget.CKWApp.Button.Outlined"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/height_button"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:layout_gravity="center_horizontal"
+            android:clickable="true"
+            android:focusable="true"
+            android:minWidth="180dp"
+            android:text="观看更多视频" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

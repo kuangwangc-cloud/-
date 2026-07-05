@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  影音播放页 · 顶部渐变背景
+  dark blue-purple → deep teal-green，视觉沉浸感
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="180"
+        android:endColor="#1A365D"
+        android:startColor="#0D253F"
+        android:type="linear" />
+</shape>

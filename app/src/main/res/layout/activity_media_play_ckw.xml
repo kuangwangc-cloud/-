@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_media_play_gradient"
+    android:fitsSystemWindows="true">
+
+    <!-- 顶部渐变背景 + 内容容器 -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/tb_play"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@android:color/transparent"
+            android:elevation="0dp"
+            app:navigationIcon="@drawable/ic_notify_prev"
+            app:navigationIconTint="@color/white"
+            app:title="影音播放"
+            app:titleTextColor="@color/white" />
+
+        <!-- 视频 / 音频封面播放区 -->
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2.5"
+            android:gravity="center">
+
+            <!-- 视频播放器 -->
+            <VideoView
+                android:id="@+id/vv_player"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <!-- 音频模式封面卡片 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_artwork"
+                android:layout_width="240dp"
+                android:layout_height="240dp"
+                android:layout_gravity="center"
+                android:visibility="visible"
+                app:cardCornerRadius="120dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="#22FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <!-- 音频封面图标（旋转动画） -->
+                    <ImageView
+                        android:id="@+id/iv_disc"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:alpha="0.9"
+                        android:contentDescription="专辑封面"
+                        android:src="@mipmap/ic_launcher_round" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="🎵"
+                        android:textSize="32sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- 加载遮罩 -->
+            <ProgressBar
+                android:id="@+id/pb_loading"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_gravity="center"
+                android:indeterminateTint="@color/white"
+                android:visibility="gone" />
+
+            <!-- 错误提示 -->
+            <TextView
+                android:id="@+id/tv_player_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:text="加载失败，请检查网络"
+                android:textColor="#80FFFFFF"
+                android:textSize="14sp"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <!-- 播放控制卡片 -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_media_card_gradient"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:contentPadding="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <!-- 曲目信息 -->
+                <TextView
+                    android:id="@+id/tv_track_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="marquee"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:text="校园之声"
+                    android:textColor="@color/white"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_track_artist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="青柚FM · 音乐频道"
+                    android:textColor="#99FFFFFF"
+                    android:textSize="14sp" />
+
+                <!-- 进度条区域 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <!-- 自定义 SeekBar（Material 滑块 + 白色轨道） -->
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/slider_progress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:progress="0"
+                        android:stepSize="1.0"
+                        app:haloColor="#33FFFFFF"
+                        app:thumbColor="@color/white"
+                        app:thumbRadius="8dp"
+                        app:trackColor="#44FFFFFF"
+                        app:trackColorActive="@color/white"
+                        app:trackHeight="3dp" />
+
+                    <!-- 时间展示 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tv_current_time"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="00:00"
+                            android:textColor="#CCFFFFFF"
+                            android:textSize="13sp" />
+
+                        <TextView
+                            android:id="@+id/tv_total_time"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="00:00"
+                            android:textColor="#CCFFFFFF"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 播放控制按钮组 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <!-- 模式切换：音频 ← -->
+                    <ImageButton
+                        android:id="@+id/btn_mode"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_marginEnd="20dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="切换音频/视频模式"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_notify_prev"
+                        android:tint="#CCFFFFFF" />
+
+                    <!-- 上一曲 -->
+                    <ImageButton
+                        android:id="@+id/btn_prev"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="上一曲"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_notify_prev"
+                        android:tint="@color/white" />
+
+                    <!-- 播放/暂停（大圆形暖橙按钮） -->
+                    <ImageButton
+                        android:id="@+id/btn_play"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_marginHorizontal="28dp"
+                        android:background="@drawable/bg_play_btn"
+                        android:contentDescription="播放/暂停"
+                        android:elevation="4dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_notify_play"
+                        android:tint="@color/white" />
+
+                    <!-- 下一曲 -->
+                    <ImageButton
+                        android:id="@+id/btn_next"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="下一曲"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_notify_next"
+                        android:tint="@color/white" />
+
+                    <!-- 停止/关闭 -->
+                    <ImageButton
+                        android:id="@+id/btn_stop"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_marginStart="20dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="停止播放"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_notify_stop"
+                        android:tint="#CCFFFFFF" />
+                </LinearLayout>
+
+                <!-- 播放列表指示 -->
+                <TextView
+                    android:id="@+id/tv_track_index"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="1 / 4"
+                    android:textColor="#88FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

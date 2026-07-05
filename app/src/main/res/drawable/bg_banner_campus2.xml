@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 校园资讯 Banner 2 - 活力青春·运动会 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 暖橙红渐变 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#FF7E5F"
+                android:endColor="#FEB47B"
+                android:angle="225" />
+        </shape>
+    </item>
+    <!-- 光芒射线效果 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#33FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="315"
+                android:centerY="0.2" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 校园资讯 Banner 4 - 绿荫校园·社团活动 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 翠绿到碧绿渐变 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#11998E"
+                android:endColor="#38EF7D"
+                android:angle="180" />
+        </shape>
+    </item>
+    <!-- 上方柔光 -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#33FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="270" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    青柚校园 · 数组资源（姓名缩写前缀 Xx 版）
+    用于统计页 Spinner 等下拉选择器
+-->
+<resources>
+    <!-- 打卡统计周期选择 -->
+    <string-array name="checkin_stat_periods">
+        <item>📅 最近7天</item>
+        <item>📅 最近30天</item>
+    </string-array>
+</resources>
